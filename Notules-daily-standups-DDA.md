@@ -85,3 +85,40 @@
 - Matthijs
  - Liep nergens aan vast
 
+----------------------------------------------------------
+
+# Notulen standup Donderdag 22-05
+
+**Wat heb je gisteren gedaan?**
+- Ravi
+ - Gewerkt aan de events pagina en de cards van de overons pagina
+
+- Branco
+ - Gewerkt aan leden pagina omzetten naar partials
+
+- Matthijs
+ - Animatie design gemaakt
+
+**Wat ga je vandaag doen?**
+- Ravi
+ - Doorwerken aan events pagina en details pagina en doorwerken aan de overons pagina en alles commiten
+
+- Branco
+ - overons partials toevoegen en header maken en committen
+
+- Matthijs
+ - Vacature pagina omzetten aan de hand van de partials
+
+**Loop je ergens vast:**
+- Ravi
+ - Liep nergens aan vast
+
+- Branco
+ - Liep nergens aan vast
+
+- Matthijs
+ - Liep nergens aan vast
+
+
+
+
