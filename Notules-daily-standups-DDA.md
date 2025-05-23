@@ -5,23 +5,23 @@
 
 **Wat ga je vandaag doen?**
 - Ravi
- - Animatie in figma maken en bedenken
+ -- Animatie in figma maken en bedenken
 
 - Branco
- - Animatie in figma maken en bedenken
+ -- Animatie in figma maken en bedenken
 
 - Matthijs
- - Animatie in figma maken en bedenken
+ -- Animatie in figma maken en bedenken
 
 **Loop je ergens vast:**
 - Ravi
- - Ik moet uitzoeken hoe ik een scroll animatie in figma moet maken
+ -- Ik moet uitzoeken hoe ik een scroll animatie in figma moet maken
 
 - Branco
- - Uitzoeken hoe ik die counter maak in de header
+ -- Uitzoeken hoe ik die counter maak in de header
 
 - Matthijs
- - Ziek( bedenken welke animatie ik wil gaan maken )
+ -- Ziek( bedenken welke animatie ik wil gaan maken )
 
 ----------------------------------------------------------
 
@@ -29,27 +29,27 @@
 
 **Wat heb je gisteren gedaan?**
 - Allen
- - Animaties bedacht en ontwerpen in figma
+ -- Animaties bedacht en ontwerpen in figma
 
 **Wat ga je vandaag doen?**
 - Ravi
- - De event pagina omzetten aan de hand van de partials
+ -- De event pagina omzetten aan de hand van de partials
 
 - Branco
- - lid en leden pagina maken aan de hand van partials
+ -- lid en leden pagina maken aan de hand van partials
 
 - Matthijs
- - Verder gaan met de animatie en figma
+ -- Verder gaan met de animatie en figma
 
 **Loop je ergens vast:**
 - Ravi
- - Ik moet uitzoeken hoe ik de id kan meegeven aan de partial href
+ -- Ik moet uitzoeken hoe ik de id kan meegeven aan de partial href
 
 - Branco
- - Liep nergens aan vast
+ -- Liep nergens aan vast
 
 - Matthijs
- - Liep nergens aan vast
+ -- Liep nergens aan vast
 
 ----------------------------------------------------------
 
@@ -57,33 +57,33 @@
 
 **Wat heb je gisteren gedaan?**
 - Ravi
- - Gewerkt aan de events pagina en de cards van de overons pagina
+ -- Gewerkt aan de events pagina en de cards van de overons pagina
 
 - Branco
- - Gewerkt aan leden pagina omzetten naar partials
+ -- Gewerkt aan leden pagina omzetten naar partials
 
 - Matthijs
- - Animatie design gemaakt
+ -- Animatie design gemaakt
 
 **Wat ga je vandaag doen?**
 - Ravi
- - Doorwerken aan events pagina en details pagina en doorwerken aan de overons pagina
+ -- Doorwerken aan events pagina en details pagina en doorwerken aan de overons pagina
 
 - Branco
- - Aantal fixes verwerken en header leden pagina maken
+ -- Aantal fixes verwerken en header leden pagina maken
 
 - Matthijs
- - animatie view transition maken in code en verwerken
+ -- animatie view transition maken in code en verwerken
 
 **Loop je ergens vast:**
 - Ravi
- - Liep nergens aan vast
+ -- Liep nergens aan vast
 
 - Branco
- - Liep nergens aan vast
+ -- Liep nergens aan vast
 
 - Matthijs
- - Liep nergens aan vast
+ -- Liep nergens aan vast
 
 ----------------------------------------------------------
 
@@ -91,33 +91,33 @@
 
 **Wat heb je gisteren gedaan?**
 - Ravi
- - Gewerkt aan de events pagina en de cards van de overons pagina
+ -- Gewerkt aan de events pagina en de cards van de overons pagina
 
 - Branco
- - Gewerkt aan leden pagina omzetten naar partials
+ -- Gewerkt aan leden pagina omzetten naar partials
 
 - Matthijs
- - Animatie design gemaakt
+ -- Animatie design gemaakt
 
 **Wat ga je vandaag doen?**
 - Ravi
- - Doorwerken aan events pagina en details pagina en doorwerken aan de overons pagina en alles commiten
+ -- Doorwerken aan events pagina en details pagina en doorwerken aan de overons pagina en alles commiten
 
 - Branco
- - overons partials toevoegen en header maken en committen
+ -- overons partials toevoegen en header maken en committen
 
 - Matthijs
- - Vacature pagina omzetten aan de hand van de partials
+ -- Vacature pagina omzetten aan de hand van de partials
 
 **Loop je ergens vast:**
 - Ravi
- - Liep nergens aan vast
+ -- Liep nergens aan vast
 
 - Branco
- - Liep nergens aan vast
+ -- Liep nergens aan vast
 
 - Matthijs
- - Liep nergens aan vast
+ -- Liep nergens aan vast
 
 
 
