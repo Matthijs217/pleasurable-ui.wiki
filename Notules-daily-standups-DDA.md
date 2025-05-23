@@ -119,6 +119,41 @@
 - Matthijs
  -- Liep nergens aan vast
 
+----------------------------------------------------------
+
+# Notulen standup Vrijdag 23-05
+
+**Wat heb je gisteren gedaan?**
+- Ravi
+ -- Gewerkt aan events pagina en over ons cards
+
+- Branco
+ -- Gewerkt overons pagina en committen 
+
+- Matthijs
+ -- Gewerkt aan de vacature pagina en de partials verwerkt en gecommit
+
+**Wat ga je vandaag doen?**
+- Ravi
+ --
+
+- Branco
+ --
+
+- Matthijs
+ -- 
+
+**Loop je ergens vast:**
+- Ravi
+ -- 
+
+- Branco
+ -- 
+
+- Matthijs
+ -- 
+
+
 
 
 
