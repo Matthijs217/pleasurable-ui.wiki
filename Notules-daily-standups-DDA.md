@@ -18,7 +18,7 @@
  -- Ik moet uitzoeken hoe ik een scroll animatie in figma moet maken
 
 - Branco
- -- Uitzoeken hoe ik die counter maak in de header
+ -- Uitzoeken hoe ik die counter maak header bugfix fiksen
 
 - Matthijs
  -- Ziek( bedenken welke animatie ik wil gaan maken )
@@ -101,10 +101,10 @@
 
 **Wat ga je vandaag doen?**
 - Ravi
- -- Doorwerken aan events pagina en details pagina en doorwerken aan de overons pagina en alles commiten
+ -- Doorwerken aan events pagina en details pagina en doorwerken aan de overons pagina cards en alles commiten
 
 - Branco
- -- overons partials toevoegen en header maken en committen
+ -- overons partials toevoegen en video section maken overons
 
 - Matthijs
  -- Vacature pagina omzetten aan de hand van de partials
