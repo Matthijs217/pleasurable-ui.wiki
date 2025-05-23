@@ -1,9 +1,9 @@
 # Notulen standup maandag 19-05
 
-Wat heb je gisteren gedaan?
+**Wat heb je gisteren gedaan?**
 - weekend
 
-Wat ga je vandaag doen?
+**Wat ga je vandaag doen?**
 - Ravi
  - Animatie in figma maken en bedenken
 
@@ -13,7 +13,7 @@ Wat ga je vandaag doen?
 - Matthijs
  - Animatie in figma maken en bedenken
 
-Loop je ergens vast:
+**Loop je ergens vast:**
 - Ravi
  - Ik moet uitzoeken hoe ik een scroll animatie in figma moet maken
 
@@ -27,13 +27,11 @@ Loop je ergens vast:
 
 # Notulen standup Dinsdag 20-05
 
-Wat heb je gisteren gedaan?
+**Wat heb je gisteren gedaan?**
 - Allen
  - Animaties bedacht en ontwerpen in figma
 
-----------
-
-Wat ga je vandaag doen?
+**Wat ga je vandaag doen?**
 - Ravi
  - De event pagina omzetten aan de hand van de partials
 
@@ -43,9 +41,7 @@ Wat ga je vandaag doen?
 - Matthijs
  - Verder gaan met de animatie en figma
 
-----------
-
-Loop je ergens vast:
+**Loop je ergens vast:**
 - Ravi
  - Ik moet uitzoeken hoe ik de id kan meegeven aan de partial href
 
@@ -59,7 +55,7 @@ Loop je ergens vast:
 
 # Notulen standup Woensdag 21-05
 
-Wat heb je gisteren gedaan?
+**Wat heb je gisteren gedaan?**
 - Ravi
  - Gewerkt aan de events pagina en de cards van de overons pagina
 
@@ -69,9 +65,7 @@ Wat heb je gisteren gedaan?
 - Matthijs
  - Animatie design gemaakt
 
-----------
-
-Wat ga je vandaag doen?
+**Wat ga je vandaag doen?**
 - Ravi
  - Doorwerken aan events pagina en details pagina en doorwerken aan de overons pagina
 
@@ -81,9 +75,7 @@ Wat ga je vandaag doen?
 - Matthijs
  - animatie view transition maken in code en verwerken
 
-----------
-
-Loop je ergens vast:
+**Loop je ergens vast:**
 - Ravi
  - Liep nergens aan vast
 
